@@ -1,16 +1,6 @@
 # Video Style Skills for Claude
 
-A collection of three production-ready **Claude Skills** for creating vertical (9:16) explainer videos in distinct visual styles. Each skill captures the visual grammar, editing rhythm, and production workflow of a reference video style—so you can generate new videos that *feel* like the originals without copying assets.
-
----
-
-## 🎞️ Preview
-
-<p align="center">
-  <img src="assets/videos.gif" alt="All Three Styles — Illustrated Survival, Minimalist Fitness, Cinematic 3D Science" width="800">
-</p>
-
-*Above: Reference-style previews for all three skills (Illustrated Survival → Minimalist Fitness → Cinematic 3D Science)*
+A collection of three production-ready **Claude Skills** for creating vertical (9:16) explainer videos in distinct visual styles. Each skill captures the visual grammar, editing rhythm, and production-ready output format that make each style distinctive.
 
 ---
 
@@ -75,7 +65,7 @@ Copy-Item video-style-1, video-style-2, video-style-3 -Destination $env:USERPROF
 
 ### For Other Claude Environments
 
-Place the folders wherever your environment expects skills (e.g., `.claude/skills/` in a project, or a global skills directory). Each `SKILL.md` contains the `name` and `description` fields that Claude uses for auto-discovery.
+Place the folders wherever your environment expects skills (e.g., `.claude/skills/` in a project, or a global skills directory). Each `SKILL.md` contains the `name` and `description` fields that Claude uses for discovery.
 
 ---
 
@@ -144,7 +134,7 @@ We welcome improvements! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines o
 
 MIT License — see [LICENSE](LICENSE) for details.
 
-> **Note:** These skills describe *visual languages* observed from reference videos. They do not include any copyrighted assets, footage, or audio from the references. All production assets must be created originally or licensed appropriately.
+> **Note:** These skills describe *visual languages* observed from reference videos. They do not include any copyrighted assets, footage, or audio from the references. All production assets must be created independently or licensed appropriately.
 
 ---
 
