@@ -43,7 +43,6 @@ ehthumbs.db
 *.png
 *.jpg
 *.jpeg
-*.gif
 *.webp
 *.psd
 *.ai
@@ -53,6 +52,9 @@ ehthumbs.db
 *.obj
 *.glb
 *.gltf
+
+# Allow GIFs in assets/ for README previews
+!assets/*.gif
 
 # Archives
 *.zip
