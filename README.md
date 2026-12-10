@@ -4,6 +4,14 @@ A collection of three production-ready **Claude Skills** for creating vertical (
 
 ---
 
+## 🎞️ Preview
+
+![All Three Styles — Illustrated Survival, Minimalist Fitness, Cinematic 3D Science](assets/videos.gif)
+
+*Above: Reference-style previews for all three skills (Illustrated Survival → Minimalist Fitness → Cinematic 3D Science)*
+
+---
+
 ## 🎬 The Three Styles
 
 | Skill | Style | Best For | Reference Duration |
