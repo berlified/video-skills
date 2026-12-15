@@ -32,15 +32,21 @@ Use the **Skill Improvement** template for:
 
 ## 🔧 Development Setup
 
-No build step required—these are Markdown instruction files.
+No build step required—the skills are Markdown instruction files. A zero-dependency Python 3.9+ helper CLI (`scripts/skillkit.py`) is included for validation, installation, and testing.
 
 ```bash
 # Clone
 git clone https://github.com/berlified/video-skills.git
 cd video-skills
 
-# Make changes to .md files
-# Test by copying to your ~/.claude/skills/ and invoking in Claude
+# Check that every skill's frontmatter and reference links are valid
+python3 scripts/skillkit.py validate
+
+# Run the helper CLI's unit tests
+python3 -m unittest discover -s tests -v
+
+# Install locally and invoke a skill in Claude
+python3 scripts/skillkit.py install --force
 ```
 
 ---

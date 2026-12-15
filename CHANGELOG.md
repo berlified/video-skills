@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Python helper CLI (`scripts/skillkit.py`) with `list`, `info`, `validate`, and `install` commands (standard library only, Python 3.9+)
+- Unit tests for the helper CLI (`tests/test_skillkit.py`)
+- README Python badge and helper CLI documentation
 - Initial release of three video style skills
 - `video-style-1`: Illustrated survival/preparedness story explainer
 - `video-style-2`: Minimalist white-background fitness explainer

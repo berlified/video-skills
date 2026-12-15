@@ -1,5 +1,7 @@
 # Video Style Skills for Claude
 
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](scripts/skillkit.py)
+
 A collection of three production-ready **Claude Skills** for creating vertical (9:16) explainer videos in distinct visual styles. Each skill captures the visual grammar, editing rhythm, and production-ready output format that make each style distinctive.
 
 ---
@@ -17,7 +19,7 @@ A collection of three production-ready **Claude Skills** for creating vertical (
 ## 📁 Repository Structure
 
 ```
-skills/
+video-skills/
 ├── LICENSE
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
@@ -28,6 +30,12 @@ skills/
 │   │   ├── feature_request.md
 │   │   └── skill_improvement.md
 │   └── PULL_REQUEST_TEMPLATE.md
+├── assets/
+│   └── videos.gif
+├── scripts/
+│   └── skillkit.py            # Helper CLI: list, validate, install
+├── tests/
+│   └── test_skillkit.py
 ├── video-style-1/
 │   ├── SKILL.md
 │   └── references/
@@ -49,7 +57,34 @@ skills/
 
 ## 🚀 Quick Install
 
-### For Claude Code / Claude Desktop
+### With the helper CLI
+
+The repo ships with `skillkit`, a zero-dependency Python 3.9+ CLI that validates and installs the skills for you:
+
+```bash
+# Preview what would be installed (writes nothing)
+python3 scripts/skillkit.py install --dry-run
+
+# Install all three skills into ~/.claude/skills/
+python3 scripts/skillkit.py install
+
+# Install a single skill, or choose a custom destination
+python3 scripts/skillkit.py install video-style-1 --target /path/to/skills
+
+# Replace skills that are already installed
+python3 scripts/skillkit.py install --force
+```
+
+Existing skill folders are left untouched unless you pass `--force`. Other commands:
+
+| Command | What it does |
+|---------|--------------|
+| `python3 scripts/skillkit.py list` | Show all skills with a short description |
+| `python3 scripts/skillkit.py info video-style-1` | Show one skill's metadata and files |
+| `python3 scripts/skillkit.py validate` | Check frontmatter and `references/` links for every skill |
+| `python3 scripts/skillkit.py install --help` | Show all install options |
+
+### Manually (For Claude Code / Claude Desktop)
 
 Copy the three skill folders into your Claude skills directory:
 
